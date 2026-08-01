@@ -1,0 +1,31 @@
+/* 1. Metric/KPI Card Styling */
+[data-testid="stMetric"] {
+    background-color: #1f2c3a !important; /* Matches your dashboard blue-grey */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    border-left: 6px solid #1f66bd !important;
+}
+
+/* 2. Force Metric Text Colors to be Visible */
+[data-testid="stMetricLabel"] p {
+    color: #cbd5e0 !important; /* Light text for labels */
+    font-size: 1rem !important;
+}
+
+[data-testid="stMetricValue"] div {
+    color: #ffffff !important; /* Pure white for numbers */
+    font-weight: 700 !important;
+}
+
+/* 3. Plotly Chart Container Spacing */
+[data-testid="stPlotlyChart"] {
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* 4. Main Menu Sidebar Header */
+.css-17l244g {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
